@@ -12,6 +12,7 @@ A personal recipe management application with a focus on simplicity, elegance, a
 - 🔒 **Multi-User** - Each user has their own isolated data namespace
 - 📱 **Mobile-First** - Responsive design that works on all devices
 - ☁️ **Cloud Sync** - Firebase backend with graceful fallback to memory storage
+- 🤖 **MCP Server** - AI assistant integration for managing recipes through chat
 
 ## 🚀 Quick Start
 
@@ -40,8 +41,22 @@ FIREBASE_PROJECT_ID=your-project-id
 FIREBASE_SERVICE_ACCOUNT_KEY={"type":"service_account",...}
 ```
 
+## 🤖 MCP Server (AI Assistant Integration)
+
+Sous includes an MCP (Model Context Protocol) server that allows AI assistants like Claude to manage your recipes directly from chat sessions. You can read, create, update, and search recipes using natural language.
+
+**See [MCP-README.md](MCP-README.md) for setup instructions.**
+
+Quick setup:
+```bash
+# MCP server is ready to use after npm install
+# Configure in Claude Desktop's config file
+# See MCP-README.md for detailed instructions
+```
+
 ## 📖 Documentation
 
+- **[MCP-README.md](MCP-README.md)** - AI assistant integration setup and usage
 - **[FEATURES.md](FEATURES.md)** - Detailed feature documentation
 - **[TESTING.md](TESTING.md)** - Manual testing scenarios and smoke tests
 - **[changelog.md](changelog.md)** - Version history and changes
